@@ -1,0 +1,6 @@
+{
+  "name": "record-revision-slice",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test/" }
+}
